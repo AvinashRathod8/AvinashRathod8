@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="419" height="235" rx="14" fill="#fbfaf6" stroke="#dad7cb"/>
+<text x="28" y="40" font-size="11" fill="#8a610c" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,monospace" letter-spacing="1">LLM APP · GUARDRAILS</text>
+<text x="28" y="72" font-size="22" fill="#191815" font-weight="700" text-anchor="start" letter-spacing="-.4">TrialMatch AI</text>
+<text x="28" y="100" font-size="14" fill="#5a574e" font-weight="400" text-anchor="start">Finds recruiting clinical trials from a</text>
+<text x="28" y="121" font-size="14" fill="#5a574e" font-weight="400" text-anchor="start">plain-language description. Code-level rules cap the</text>
+<text x="28" y="142" font-size="14" fill="#5a574e" font-weight="400" text-anchor="start">LLM&#x27;s score when the evidence is thin.</text>
+<rect x="28" y="192" width="60" height="24" rx="12" fill="#efede5" stroke="#dad7cb"/><text x="58.045" y="208" font-size="11.5" fill="#5a574e" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,monospace">OpenAI</text>
+<rect x="96.09" y="192" width="144" height="24" rx="12" fill="#efede5" stroke="#dad7cb"/><text x="168.225" y="208" font-size="11.5" fill="#5a574e" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,monospace">Structured outputs</text>
+<rect x="248.35999999999999" y="192" width="81" height="24" rx="12" fill="#efede5" stroke="#dad7cb"/><text x="288.9275" y="208" font-size="11.5" fill="#5a574e" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,monospace">Streamlit</text>
+</svg>

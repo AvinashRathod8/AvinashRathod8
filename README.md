@@ -1,68 +1,41 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Avinash Rathod: AI Engineer" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg">
+  <img src="assets/light/header.svg" alt="Avinash Rathod, AI Engineer in Bengaluru. I build agentic workflows, RAG systems and LLM apps." width="100%">
+</picture>
 
-  <p>
-    <b>Software Design Engineer @ WinWire (NTT DATA)</b> • <b>Ex-Agentic Workflow Engineer @ HigherEd BPO</b> • <b>RV College of Engineering</b> • <b>3+ Years Experience</b>
-  </p>
+<p>
+  <a href="https://avinashrathod8.github.io/"><img src="https://img.shields.io/badge/Portfolio-avinashrathod8.github.io-e3b85b?style=flat-square&labelColor=1a1a19" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/avinash-rathod-71509720b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-e3b85b?style=flat-square&labelColor=1a1a19&logo=linkedin&logoColor=e3b85b" alt="LinkedIn"></a>
+  <a href="mailto:aviravi08@gmail.com"><img src="https://img.shields.io/badge/Email-aviravi08%40gmail.com-e3b85b?style=flat-square&labelColor=1a1a19&logo=gmail&logoColor=e3b85b" alt="Email"></a>
+</p>
 
-  <a href="mailto:aviravi08@gmail.com"><img src="https://img.shields.io/badge/Email-Me-d14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/avinash-rathod-71509720b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://avinashrathod8.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-3b82f6?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-</div>
+I'm an AI engineer with **3+ years** across agentic workflows, RAG, conversational AI and API integration. I've spent years close to production, fixing integrations, sign-in failures and live incidents, so I build agents that **check their evidence, retry within limits and say when they don't know**.
 
----
+- **Now:** Software Design Engineer at **WinWire** (part of NTT DATA), building automation and enterprise apps for healthcare, where every solution has to meet compliance rules.
+- **Before:** Agentic Workflow Engineer and Product Solution Engineer at **HigherEd BPO**: end-to-end workflows in Dify, RAG systems, and AI chatbots that cut support tickets for a US university SaaS platform.
+- **Recognition:** Star Performer Award (April 2025) and Shining Star Award. Graduate of RV College of Engineering, Bengaluru.
 
-## At a glance
+<br>
 
-| | |
-|:--|:--|
-| **Role** | AI Engineer (Agentic AI, RAG & LLM apps), 3+ years |
-| **Now** | WinWire, part of NTT DATA: automation and enterprise applications for healthcare, in a regulated, compliance-first setting |
-| **Before** | HigherEd BPO: agentic workflows in Dify, RAG systems, and AI chatbots that cut support ticket volume for a US university SaaS platform |
-| **Specializations** | Agentic workflows (LangGraph, OpenAI Agents SDK, MCP, Dify), RAG (Pinecone), serverless LLM apps (Bedrock, Lambda, Terraform) |
-| **Core competency** | Turning business processes into AI that retrieves the right facts, calls the right tools and knows when to stop |
-| **Recognition** | Star Performer Award (April 2025) and Shining Star Award |
+### Selected work
 
-## What I do
+<a href="https://avinashrathod8.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-trials.svg"><img src="assets/light/p-trials.svg" alt="Clinical Trial Finder" width="49%"></picture></a>
+<a href="https://github.com/AvinashRathod8/Enterprise-IT-Support-Agentic-RAG-Copilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-copilot.svg"><img src="assets/light/p-copilot.svg" alt="IT Support Copilot" width="49%"></picture></a>
+<a href="https://github.com/AvinashRathod8/trialmatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-trialmatch.svg"><img src="assets/light/p-trialmatch.svg" alt="TrialMatch AI" width="49%"></picture></a>
+<a href="https://github.com/AvinashRathod8/cybersecurity-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-security.svg"><img src="assets/light/p-security.svg" alt="Cybersecurity Analyzer" width="49%"></picture></a>
 
-I build agents that check their evidence, retry within limits and say when they don't know. Years close to production (integrations, SAML/OAuth sign-in failures, live incidents) taught me that the hard part of AI is what happens *after* the demo works.
+<sub>Also: <a href="https://github.com/AvinashRathod8/twin">Digital Twin</a>, a chat version of me running serverless on AWS Bedrock, Lambda and Terraform.</sub>
 
-## The numbers
+<br>
 
-<div align="center">
-  <img src="assets/pizza.svg" alt="Contribution pizza: private work, commits, repos, PRs, reviews and issues" width="100%" />
-  <br>
-  <img src="assets/stats.svg" alt="Live stats: numbers, language mix and activity" width="100%" />
-  <br><sub>Generated by <a href="scripts/generate_stats.py">my own script</a> and refreshed daily by GitHub Actions.</sub>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg">
+  <img src="assets/light/stack.svg" alt="Stack: LangGraph, OpenAI Agents SDK, MCP, Dify, Azure OpenAI, Amazon Bedrock, Pinecone, Python, FastAPI, Next.js, TypeScript, AWS Lambda, Azure Container Apps, Docker, Terraform" width="100%">
+</picture>
 
-## Recent work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg">
+  <img src="assets/light/stats.svg" alt="Live GitHub stats: contributions, active days, repos, languages and weekly activity" width="100%">
+</picture>
 
-- **Agentic workflows:** end-to-end business-process automation in Dify, with LLM-driven logic calling APIs and external services.
-- **Retrieval:** RAG systems that made automated knowledge retrieval more accurate, plus an agentic RAG copilot that trusts company docs first, falls back to the web, and declines when neither is good enough.
-- **Guardrails:** code-level rules that cap an LLM's score when the evidence is thin, and eligibility checks that quote their sources.
-- **Reliability:** root-cause analysis of workflow failures and production incidents, and post-release monitoring to keep downtime low.
-- **Conversational AI:** chatbots that reduced support ticket volume and improved response times.
-
-## Featured projects
-
-| Project | What it does |
-|:--|:--|
-| **Clinical Trial Finder** *(private)* | LangGraph pipeline that checks every eligibility rule against a patient's profile, explains trials in Hindi and Kannada, and makes a one-page PDF for the doctor |
-| [**Enterprise IT Support Copilot**](https://github.com/AvinashRathod8/Enterprise-IT-Support-Agentic-RAG-Copilot) | Agentic RAG with LangGraph and Pinecone: grades its own retrieval, falls back to the web, and declines when evidence is weak |
-| [**TrialMatch AI**](https://github.com/AvinashRathod8/trialmatch) | Finds recruiting clinical trials from a plain-language description, with criterion-by-criterion eligibility and evidence-capped scores |
-| [**Cybersecurity Analyzer**](https://github.com/AvinashRathod8/cybersecurity-analyzer) | OpenAI Agents SDK agent that scans Python code with Semgrep over MCP and ranks every issue with a suggested fix |
-| [**Digital Twin**](https://github.com/AvinashRathod8/twin) | A chat version of me with conversation memory, serverless on AWS (Bedrock, Lambda, S3) and defined in Terraform |
-
-## Stack, by layer
-
-| **Agentic AI & LLMs** | **Cloud & Infrastructure** | **Backend & Frontend** | **Integration & Data** |
-|:---:|:---:|:---:|:---:|
-| ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat-square&logo=postman&logoColor=white) |
-| ![OpenAI](https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white) | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square) ![Dify](https://img.shields.io/badge/Dify-1C64F2?style=flat-square) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![SAML/OAuth](https://img.shields.io/badge/SAML_%2F_OAuth-EB5424?style=flat-square&logo=auth0&logoColor=white) |
-| ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![Bedrock](https://img.shields.io/badge/Amazon_Bedrock-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) | ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white) ![Container Apps](https://img.shields.io/badge/Azure_Container_Apps-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) | ![Semgrep](https://img.shields.io/badge/Semgrep-2D3748?style=flat-square&logo=semgrep&logoColor=white) |
-
-<div align="center">
-  <sub><i>Building agents that earn trust.</i></sub>
-</div>
+<p align="center"><sub>Every card here is drawn by <a href="scripts/render.py">my own script</a> and follows your light or dark theme.</sub></p>
